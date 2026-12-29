@@ -111,11 +111,11 @@ on a trusted network or VLAN.
 ## Development
 
 ```bash
-pip install pytest-homeassistant-custom-component
+pip install pytest-homeassistant
 ```
 
 ```bash
-pytest tests
+pytest -p pytest_homeassistant tests
 ```
 
 The client lives in `custom_components/crestron_hd_md/api.py` and has no Home
