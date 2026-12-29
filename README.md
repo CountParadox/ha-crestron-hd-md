@@ -1,14 +1,12 @@
 # Crestron HD-MD Switcher for Home Assistant
 
-A Home Assistant custom integration (installable through HACS) for Crestron
-HD-MD series HDMI switchers. It selects which input each output shows, using
-the switcher's built-in web interface over your LAN. No control processor,
-cloud or extra software is needed.
+Home Assistant integration for Crestron HD-MD series HDMI switchers. It selects
+which input each output shows, using the switcher's built-in web interface over
+your LAN. No control processor, cloud or extra software is needed.
 
-> **Status:** developed and tested against an HD-MD4x2-4K-E (firmware
-> 1.0.0.2162). Other HD-MD switchers with the same style of web interface
-> (`aj.html`) should work, but are untested. The newer "-4KZ-E" models use a
-> different web interface and are not supported.
+> **Tested with:** HD-MD4x2-4K-E (firmware 1.0.0.2162). Other HD-MD switchers with
+> the same style of web interface (`aj.html`) should work, but are untested. The
+> newer "-4KZ-E" models use a different web interface and are not supported.
 
 ## Features
 
@@ -25,11 +23,17 @@ inputs and two outputs without any configuration.
 
 ## Installation
 
-### HACS
+### Home Assistant Marketplace
 
-1. In HACS open the menu (top right) and choose **Custom repositories**.
-2. Add `https://github.com/CountParadox/ha-crestron-hd-md` with type **Integration**.
-3. Install **Crestron HD-MD Switcher** and restart Home Assistant.
+[![Open this repository in the Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=CountParadox&repository=ha-crestron-hd-md&category=integration)
+
+1. Press the button above. If the Marketplace doesn't know this repository yet, it
+   offers to add it as a custom repository first.
+2. Install **Crestron HD-MD Switcher** and restart Home Assistant.
+
+The Marketplace needs Home Assistant 2026.11 or later. On earlier versions, add
+`https://github.com/CountParadox/ha-crestron-hd-md` with type **Integration** under
+**Custom repositories** in HACS.
 
 ### Manual
 
@@ -122,3 +126,7 @@ Assistant dependency. The Home Assistant test harness does not support Windows.
 Crestron and the Crestron logo are trademarks of Crestron Electronics, Inc. The
 logo is used only to identify the switchers this integration controls; this
 project is not affiliated with or endorsed by Crestron.
+
+## More integrations
+
+All of my Home Assistant integrations: <https://countparadox.github.io/ha-integrations/>
