@@ -1,13 +1,13 @@
 """Set the integration up inside Home Assistant against the simulated switcher.
 
-Skipped unless pytest-homeassistant-custom-component is installed.
+Skipped unless pytest-homeassistant is installed.
 """
 
 from __future__ import annotations
 
 import pytest
 
-pytest.importorskip("pytest_homeassistant_custom_component")
+pytest.importorskip("pytest_homeassistant")
 
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.exceptions import HomeAssistantError  # noqa: E402
